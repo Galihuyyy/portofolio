@@ -7,6 +7,7 @@ import Navbar from './components/fragments/Navbar'
 
 import AOS from 'aos'
 import 'aos/dist/aos.css'
+import Footer from './components/fragments/Footer'
 
 AOS.init()
 
@@ -71,6 +72,8 @@ const App = () => {
       <div ref={projectRef}>
         <ProjectV2 />
       </div>
+
+      <Footer/>
     </div>
   )
 }
