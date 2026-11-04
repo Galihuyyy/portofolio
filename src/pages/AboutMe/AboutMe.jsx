@@ -2,6 +2,7 @@ import React from 'react'
 import Container from '../../components/layouts/Container'
 import ExperienceList from './components/ExperienceList'
 import ShinyText from '../../components/fragments/ShinyText/ShinyText'
+import { experience } from './Experience'
 
 const AboutMe = () => {
     return (
@@ -33,11 +34,12 @@ const AboutMe = () => {
                     <div id="experience" data-aos="fade-right" data-aos-duration="500" data-aos-delay="200" className='w-full'>
                         <h1 className='font-bold mb-5 max-md:text-center'>Experience</h1>
                         <ul className='h-50 overflow-auto flex flex-col gap-y-6 mb-6'>
-                            <ExperienceList data={{ title: "Harisenin", deskripsi: "Bootcamp simulasi kerja Full-Stack Web Developer", year: "2024" }} />
+                            {experience.map((exp, index) => <ExperienceList key={index} data={exp} />)}
+                            {/* <ExperienceList data={{ title: "Harisenin", deskripsi: "Bootcamp simulasi kerja Full-Stack Web Developer", year: "2024" }} />
                             <ExperienceList data={{ title: "LKS SMK", deskripsi: "LKS Web Technologies Tingkat Kabupaten", year: "2024" }} />
                             <ExperienceList data={{ title: "UBIG", deskripsi: "Bootcamp LKS SMK 2025", year: "2024" }} />
                             <ExperienceList data={{ title: "LKS SMK", deskripsi: "LKS Web Technologies Tingkat Provinsi", year: "2025" }} />
-                            <ExperienceList data={{ title: "FLOO ID Internship", deskripsi: "Magang di PT. FLOO INTEGRA DIGITAL [ Sidoarjo ]", year: "2025" }} />
+                            <ExperienceList data={{ title: "FLOO ID Internship", deskripsi: "Magang di PT. FLOO INTEGRA DIGITAL [ Sidoarjo ]", year: "2025" }} /> */}
                         </ul>
                         <p className="text-neutral-500 text-sm font-semibold max-md:text-center">Feel free to <span className='text-gray-200'>drop me a line</span> or check my <a target='_blank' href='https://www.instagram.com/gleesparkle_/' className="text-gray-200"> Instagram</a></p>
                     </div>
