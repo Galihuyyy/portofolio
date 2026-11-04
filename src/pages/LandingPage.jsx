@@ -1,6 +1,6 @@
 import { BubbleChat } from "../components/fragments/BubbleChat"
 import Container from "../components/layouts/Container"
-import profile from "../assets/images/profile-3.jpg"
+import profile from "../assets/images/profile-5.jpg"
 
 export const LandingPage = () => {
 
